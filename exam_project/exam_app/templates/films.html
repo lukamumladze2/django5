@@ -1,21 +1,21 @@
 {% extends "base.html" %}
-{% block title %}My Films{% endblock %}
+{% block title %}ჩემი ფილმები{% endblock %}
 
 {% block content %}
 <div class="films-page">
-    <h2>My Favorite Films</h2>
-    <p>Here is a list of my favorite films with their IMDB ratings:</p>
+    <h2>ჩემი საყვარელი ფილმები</h2>
+    <p>ქვემოთ ნაჩვენებია ჩემი საყვარელი ფილმების სია მათი IMDB რეიტინგებით:</p>
     
     <div class="film-list">
         {% for film in films %}
-        <div class="film-card {% if film.imbd > 8 %}good-film{% else %}standard-film{% endif %}">
+        <div class="film-card {% if film.imbd >= 8 %}good-film{% else %}standard-film{% endif %}">
             <h3>{{ film.title }}</h3>
-            <p class="rating">IMDB Rating: {{ film.imbd }}/10</p>
-            <p class="status {% if film.imbd > 8 %}good{% else %}standard{% endif %}">
-                {% if film.imbd > 8 %}
+            <p class="rating">IMDB რეიტინგი: {{ film.imbd }}/10</p>
+            <p class="status {% if film.imbd >= 8 %}good{% else %}standard{% endif %}">
+                {% if film.imbd >= 8 %}
                     ✅ კარგი ფილმია
                 {% else %}
-                    ⚡ სტანდარტული ფილმია
+                    ⚡ სტანდარდული ფილმია
                 {% endif %}
             </p>
         </div>
