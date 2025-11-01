@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="welcome-page">
+    <h2>Welcome to Film Database!</h2>
+    <p>This is your personal film collection manager.</p>
+    <p>Click the button below to view your favorite films:</p>
+    
+    <div style="text-align: center; margin-top: 30px;">
+        <a href="/films/" class="btn">View My Films 🎬</a>
+    </div>
+    
+    <div style="margin-top: 40px; padding: 20px; background: #e8f4f8; border-radius: 8px;">
+        <h3>About This Project</h3>
+        <p>This Django project demonstrates:</p>
+        <ul>
+            <li>Template inheritance with base.html</li>
+            <li>URL routing and views</li>
+            <li>Context data passing</li>
+            <li>For loops in templates</li>
+            <li>If conditions for film ratings</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
